@@ -1,0 +1,224 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #EFF7FF;
+    color: #20354D;
+    min-height: 100vh;
+}
+
+header {
+    height: 72px;
+    padding: 0 5%;
+    background: #E1EFFF;
+    border-bottom: 1px solid #D2E4F7;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #20354D;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.logo span, .intro h1 span { color: #3984C6; }
+
+nav { display: flex; gap: 35px; }
+
+nav a {
+    color: #536D87;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+nav a:hover { color: #3984C6; }
+
+main {
+    width: 82%;
+    max-width: 1250px;
+    margin: 75px auto;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.tag {
+    color: #3984C6;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.intro h1 {
+    font-size: clamp(38px, 5vw, 57px);
+    line-height: 1.2;
+    margin: 22px 0;
+}
+
+.intro p {
+    color: #647D96;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 17px;
+}
+
+.explore {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 13px 21px;
+    border-radius: 7px;
+    background: #3984C6;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.explore:hover { background: #286DAA; }
+
+.form-box {
+    background: #FFFFFF;
+    color: #20354D;
+    border: 1px solid #D7E7F6;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px #315B8014;
+}
+
+.form-heading {
+    padding: 23px;
+    background: #E8F3FF;
+    border-bottom: 1px solid #D7E7F6;
+    text-align: center;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.form-heading span { color: #3984C6; }
+
+form { padding: 27px; }
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 4px 0 10px;
+}
+
+label span { color: #D65B5B; }
+label small { color: #8498AA; font-weight: normal; }
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 23px;
+    border: 1px solid #D5E4F1;
+    border-radius: 7px;
+    background: #FAFCFF;
+    color: #20354D;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #3984C6;
+    box-shadow: 0 0 0 3px #3984C61A;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background: #3984C6;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover { background: #286DAA; }
+
+#message {
+    text-align: center;
+    color: #D04444;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+#result {
+    margin: 0 27px 25px;
+    padding: 16px;
+    background: #EFF7FF;
+    border: 1px solid #D7E7F6;
+    border-radius: 7px;
+    overflow-wrap: anywhere;
+    line-height: 1.7;
+}
+
+#result a, .link-item a {
+    color: #286DAA;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#result a:hover, .link-item a:hover { text-decoration: underline; }
+
+.links { margin-top: 55px; }
+.links h2 { font-size: 24px; }
+
+.links-subtitle {
+    color: #647D96;
+    font-size: 14px;
+    margin: 8px 0 20px;
+}
+
+#linkList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.link-item {
+    background: #FFFFFF;
+    color: #20354D;
+    padding: 20px;
+    border: 1px solid #D7E7F6;
+    border-radius: 9px;
+    overflow-wrap: anywhere;
+}
+
+.link-item:hover { border-color: #9CC8ED; }
+
+.link-item p {
+    color: #71869A;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+@media (max-width: 800px) {
+    main { width: 90%; margin: 50px auto; }
+    .hero { grid-template-columns: 1fr; gap: 40px; }
+    .intro { text-align: center; }
+}
+
+@media (max-width: 550px) {
+    header { padding: 0 5%; }
+    .logo { font-size: 21px; }
+    nav { gap: 15px; }
+    nav a { font-size: 12px; }
+    #linkList { grid-template-columns: 1fr; }
+    form { padding: 20px; }
+    #result { margin: 0 20px 20px; }
+}

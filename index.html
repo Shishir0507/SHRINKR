@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHRINKR - URL Shortener</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">SHRINKR<span>.</span></a>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#links">Your Links</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="intro">
+                <span class="tag">SIMPLE. SMART. SHORT.</span>
+                <h1>URL Shortener,<br>Made <span>Simple.</span></h1>
+                <p>Welcome to SHRINKR — your simple solution for creating short, shareable links.</p>
+                <p>Convert long URLs into compact links, choose custom codes and keep track of every click.</p>
+                <a href="#links" class="explore">Explore Your Links ↗</a>
+            </div>
+
+            <div class="form-box">
+                <div class="form-heading">
+                    <span>↗</span> Shorten a Link
+                </div>
+
+                <form id="urlForm">
+                    <label for="originalUrl">Long URL <span>*</span></label>
+                    <input type="url" id="originalUrl"
+                        placeholder="Paste your long URL here" required>
+
+                    <label for="customCode">Custom short code <small></small></label>
+                    <input type="text" id="customCode"
+                        placeholder="Enter your preferred code">
+
+                    <button type="submit">Shorten Link ↗</button>
+                    <p id="message"></p>
+                </form>
+
+                <div id="result"></div>
+            </div>
+        </section>
+
+        <section class="links" id="links">
+            <h2>Your Recent Links</h2>
+            <p class="links-subtitle">All your shortened URLs in one place.</p>
+            <div id="linkList"></div>
+        </section>
+    </main>
+
+</body>
+</html>
